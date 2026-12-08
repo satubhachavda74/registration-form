@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Registration Form</h2>
+
+        <form>
+
+            <div class="form-grid">
+
+                <input type="text" placeholder="First Name" required>
+
+                <input type="text" placeholder="Last Name" required>
+
+                <input type="date" required>
+
+                <div class="gender">
+                    <label>Gender:</label>
+
+                    <div class="gender-options">
+                        <label>
+                            <input type="radio" name="gender"> Female
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender"> Male
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender"> Other
+                        </label>
+                    </div>
+                </div>
+
+                <input type="email" placeholder="Email" required>
+
+                <input type="tel" placeholder="Phone Number" required>
+
+            </div>
+
+            <div class="select-box">
+                <label>Choose option</label>
+
+                <select>
+                    <option>Subject 1</option>
+                    <option>Subject 2</option>
+                    <option>Subject 3</option>
+                    <option>Subject 4</option>
+                </select>
+            </div>
+
+            <button type="submit">SUBMIT</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
